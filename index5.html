@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Básica</title>
+    <link rel="stylesheet" href="index5.css">
+</head>
+<body>
+
+    <header> 
+        <h1>Mi página básica</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#info">Info</a>
+            <a href="#Contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sección Inicio -->
+        <section id="inicio">
+            <h2>Inicio</h2>
+            <p>
+                Esta página usa <b>pseudoclases</b> como <code>:hover</code>, <code>:focus</code> y <code>:valid</code>/<code>:invalid</code>
+            </p>
+            <a class="btn" href="#Contacto">Ir al formulario</a>
+        </section>
+
+        <!-- Sección Info con tarjetas -->
+        <section id="info">
+            <h2>Info</h2>
+            <div class="cards"> 
+                <div class="card">
+                    <h3>Tarjeta 1</h3>
+                    <p>Pasa el mouse para ver <code>:hover</code>.</p>
+                </div>
+                <div class="card"> 
+                    <h3>Tarjeta 2</h3>
+                    <p>En el móvil se acomodan una debajo de otra.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Contacto con formulario -->
+        <section id="Contacto">
+            <form>
+                <h2>Contacto</h2>
+
+                <label>
+                    Nombre:
+                    <input type="text" required minlength="3" placeholder="Tu nombre"/>
+                </label>
+
+                <label>
+                    Email:
+                    <input type="email" required placeholder="Correo@ejemplo.com"/>
+                </label>
+
+                <label>
+                    Mensaje:
+                    <textarea required minlength="10" placeholder="Escribe algo"></textarea>
+                </label>
+
+                <label class="check"> 
+                    <input type="checkbox" required/>
+                    Acepto términos
+                </label>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer> 
+        <p>&copy; Todos los derechos reservados</p>
+    </footer>
+
+    
+
+</body>
+</html>
